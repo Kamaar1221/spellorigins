@@ -1,0 +1,15 @@
+{
+  "condition": {
+    "type": "origins:mod_loaded",
+    "modid": "legendary_spellbooks"
+  },
+  "powers": [
+    "spellorigins:annihilation/annihilation_bonus_novice"
+  ],
+  "icon": "legendary_spellbooks:annihilation_rune",
+  "order": 11,
+  "impact": 2,
+
+  "name": "Annihilator",
+  "description": "You are now personally seeing through the eradication of lesser beings, and a valuable asset to the Obliterator."
+}

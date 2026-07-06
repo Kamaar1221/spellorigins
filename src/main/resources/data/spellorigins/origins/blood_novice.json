@@ -1,0 +1,11 @@
+{
+  "powers": [
+    "spellorigins:blood/blood_bonus_novice"
+  ],
+  "icon": "irons_spellbooks:blood_vial",
+  "order": 2,
+  "impact": 1,
+
+  "name": "Novice Reanimator",
+  "description": "A bit of horror."
+}

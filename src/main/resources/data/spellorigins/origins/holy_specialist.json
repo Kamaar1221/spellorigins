@@ -1,0 +1,21 @@
+{
+  "powers": [
+    "spellorigins:holy/holy_bonus_specialist",
+    "spellorigins:holy/smite",
+    "spellorigins:holy/bowonlytogod",
+    "spellorigins:lon/lossofknowledge_fire",
+    "spellorigins:lon/lossofknowledge_lightning",
+    "spellorigins:lon/lossofknowledge_evocation",
+    "spellorigins:lon/lossofknowledge_ender",
+    "spellorigins:lon/lossofknowledge_nature",
+    "spellorigins:lon/lossofknowledge_aqua",
+    "spellorigins:lon/lossofknowledge_ice",
+    "spellorigins:lon/lossofknowledge_geo",
+    "spellorigins:lon/lossofknowledge"
+  ],
+  "icon": "irons_spellbooks:holy_upgrade_orb",
+  "order": 11,
+  "impact": 3,
+  "name": "Godsent",
+  "description": "The Heavens themselves sent you. Purify the world of all evil."
+}

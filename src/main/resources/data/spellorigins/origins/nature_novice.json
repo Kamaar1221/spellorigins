@@ -1,0 +1,10 @@
+{
+  "powers": [
+    "spellorigins:nature/nature_bonus_novice"
+  ],
+  "description": "You love nature, and it loves you in return.",
+  "icon": "minecraft:poisonous_potato",
+  "order": 6,
+  "impact": 1,
+  "name": "Lesser Druid"
+}

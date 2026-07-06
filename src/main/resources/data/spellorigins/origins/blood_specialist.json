@@ -1,0 +1,22 @@
+{
+  "powers": [
+    "spellorigins:blood/blood_bonus_specialist",
+    "spellorigins:blood/holy_fragility",
+    "spellorigins:blood/devour",
+    "spellorigins:lon/lossofknowledge",
+    "spellorigins:lon/lossofknowledge_fire",
+    "spellorigins:lon/lossofknowledge_eldritch",
+    "spellorigins:lon/lossofknowledge_nature",
+    "spellorigins:lon/lossofknowledge_lightning",
+    "spellorigins:lon/lossofknowledge_evocation",
+    "spellorigins:lon/lossofknowledge_ender",
+    "spellorigins:lon/lossofknowledge_geo",
+    "spellorigins:lon/lossofknowledge_ice",
+    "spellorigins:lon/lossofknowledge_aqua"
+  ],
+  "icon": "irons_spellbooks:blood_upgrade_orb",
+  "order": 4,
+  "impact": 3,
+  "name": "Archlich",
+  "description": "The master of the Dark Arts."
+}

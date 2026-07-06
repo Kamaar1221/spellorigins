@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "spellorigins:ender/ender_bonus_intermediate",
+    "spellorigins:fire/aqua_weakness",
+    "spellorigins:ender/enderbility"
+  ],
+  "icon": "irons_spellbooks:ender_rune",
+  "order": 3,
+  "impact": 2,
+  "name": "Ender-Corrupted",
+  "description": "You begin to feel more like an Enderman with your connection to the End..."
+}

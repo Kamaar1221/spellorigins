@@ -1,0 +1,10 @@
+{
+  "powers": [
+    "spellorigins:evocation/evocation_bonus_novice"
+  ],
+  "icon": "minecraft:emerald",
+  "description": "Minor Illager magic is still quite useful.",
+  "order": 4,
+  "impact": 1,
+  "name": "Novice Evocationist"
+}

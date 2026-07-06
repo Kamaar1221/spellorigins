@@ -1,0 +1,15 @@
+{
+  "condition": {
+    "type": "origins:mod_loaded",
+    "modid": "traveloptics"
+  },
+  "powers": [
+    "spellorigins:aqua/aqua_bonus_novice"
+  ],
+  "icon": "alexscaves:pearl",
+  "order": 2,
+  "impact": 1,
+
+  "name": "Water Mage",
+  "description": "Even the smallest puddle can still be deadly in the right hands..."
+}

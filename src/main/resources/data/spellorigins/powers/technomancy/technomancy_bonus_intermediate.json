@@ -1,0 +1,19 @@
+{
+  "type": "origins:multiple",
+  "name": "Technomancy Power",
+  "description": "Gain +20% geo power",
+  "geo": {
+    "type": "apoli:attribute",
+    "condition": {
+      "type": "origins:mod_loaded",
+      "modid": "cataclysm_spellbooks"
+    },
+    "modifiers": [
+      {
+        "attribute": "cataclysm_spellbooks:technomancy_spell_power",
+        "value": 0.20,
+        "operation": "multiply_base"
+      }
+    ]
+  }
+}

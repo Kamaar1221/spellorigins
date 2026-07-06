@@ -153,7 +153,6 @@ repositories {
         name = 'C4s Maven'
         url = 'https://maven.theillusivec4.top/'
     }
-
     maven {
         name = "Iron's Maven - Release"
         url = "https://code.redspace.io/releases"
@@ -195,27 +194,68 @@ dependencies {
 
     annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
 
-    //CAELUS API
-    implementation  fg.deobf("top.theillusivec4.caelus:caelus-forge:3.1.0+1.20")
-    // Origins Mod reqs
-    implementation  fg.deobf("io.github.edwinmindcraft:calio-forge:${minecraft_version}-${calio_version}")
-    implementation  fg.deobf("io.github.edwinmindcraft:apoli-forge:${minecraft_version}-${apoli_version}")
-    implementation  fg.deobf("io.github.edwinmindcraft:origins-forge:${minecraft_version}-${origins_version}-all")
-    implementation  fg.deobf("de.dafuqs:additionalentityattributes-forge:1.4.0.5+1.20.1")
-    //Irons spellbooks
-    implementation fg.deobf("io.redspace.ironsspellbooks:irons_spellbooks:1.20.1-${irons_spells_version}")
+    compileOnly fg.deobf("io.redspace:irons_spellbooks:${irons_spells_version}")
+    runtimeOnly fg.deobf("io.redspace:irons_spellbooks:${irons_spells_version}")
 
-    // PLAYER ANIMATOR ********************************************************************************************
-    runtimeOnly fg.deobf("dev.kosmx.player-anim:player-animation-lib-forge:${player_animator_version}")
+    implementation fg.deobf("top.theillusivec4.caelus:caelus-forge:${caelus_version}")
+    implementation fg.deobf("software.bernie.geckolib:geckolib-forge-${geckolib_version}")
 
-
-    // CURIOS *****************************************************************************************************
     implementation fg.deobf("top.theillusivec4.curios:curios-forge:${curios_version}:api")
     runtimeOnly fg.deobf("top.theillusivec4.curios:curios-forge:${curios_version}")
 
-    // GECKOLIB ***************************************************************************************************
-    implementation fg.deobf("software.bernie.geckolib:geckolib-forge-${minecraft_version}:${geckolib_version}")
-    implementation("com.eliotlash.mclib:mclib:20")
+    runtimeOnly fg.deobf("dev.kosmx.player-anim:player-animation-lib-forge:${player_animator_version}")
+
+// ---------- Iron's Spellbooks Addons ----------
+    compileOnly fg.deobf("curse.maven:cataclysm-spellbooks-1099461:7687059")
+    runtimeOnly fg.deobf("curse.maven:cataclysm-spellbooks-1099461:7687059")
+
+    compileOnly fg.deobf("curse.maven:gtbcs-geomancy-plus-1352485:7580390")
+    runtimeOnly fg.deobf("curse.maven:gtbcs-geomancy-plus-1352485:7580390")
+
+    compileOnly fg.deobf("curse.maven:gtbcs-spelllib-1194714:7584987")
+    runtimeOnly fg.deobf("curse.maven:gtbcs-spelllib-1194714:7584987")
+
+    compileOnly fg.deobf("curse.maven:legendary-monsters-944035:8357461")
+    runtimeOnly fg.deobf("curse.maven:legendary-monsters-944035:8357461")
+
+    compileOnly fg.deobf("curse.maven:legendary-spellbooks-1478875:8283639")
+    runtimeOnly fg.deobf("curse.maven:legendary-spellbooks-1478875:8283639")
+
+    compileOnly fg.deobf("curse.maven:winds-spellbooks-irons-spells-n-spellbooks-addon-1519158:8257717")
+    runtimeOnly fg.deobf("curse.maven:winds-spellbooks-irons-spells-n-spellbooks-addon-1519158:8257717")
+
+    compileOnly fg.deobf("curse.maven:to-tweaks-irons-spells-1046916:7424522")
+    runtimeOnly fg.deobf("curse.maven:to-tweaks-irons-spells-1046916:7424522")
+
+// ---------- Dependencies of the addons ----------
+    runtimeOnly fg.deobf("curse.maven:azurelib-817423:7922572")
+    runtimeOnly fg.deobf("curse.maven:lendercataclysm-551586:6906993")
+    compileOnly fg.deobf("curse.maven:lendercataclysm-551586:6906993")
+
+    runtimeOnly fg.deobf("curse.maven:lionfish-api-1001614:7923140")
+    runtimeOnly fg.deobf("curse.maven:jei-238222:7920915")
+
+    implementation fg.deobf("curse.maven:apothic-attributes-898963:5634071")
+
+    runtimeOnly fg.deobf("curse.maven:alexs-caves-924854:5848216")
+    runtimeOnly fg.deobf("curse.maven:citadel-331936:7476570")
+    runtimeOnly fg.deobf("curse.maven:placebo-283644:6274231")
+    runtimeOnly fg.deobf("curse.maven:mowzies-mobs-250498:7815705")
+    runtimeOnly fg.deobf("curse.maven:jade-324717:6855440")
+    runtimeOnly fg.deobf("curse.maven:ydms-mobhealthbar-mod-559894:4818965")
+    runtimeOnly fg.deobf("curse.maven:selene-499980:7664875")
+    runtimeOnly fg.deobf("curse.maven:mmmmmmmmmmmm-225738:6860192")
+    runtimeOnly fg.deobf("curse.maven:cloth-config-348521:5729105")
+    runtimeOnly fg.deobf("curse.maven:better-combat-by-daedelus-639842:5625757")
+    runtimeOnly fg.deobf("curse.maven:configured-457570:5180900")
+
+    implementation fg.deobf("curse.maven:origins-391943:7149659")
+    implementation fg.deobf("curse.maven:sinytra-connector-extras-with-vs2-support-rea-1148422:6129318")
+    implementation fg.deobf("curse.maven:forgified-fabric-api-889079:6885853")
+    implementation fg.deobf("curse.maven:sinytra-connector-890127:7594389")
+    implementation fg.deobf("curse.maven:origins-forge-474438:5314209")
+    implementation fg.deobf("curse.maven:irons-lib-1492763:8207055")
+
 
 }
 

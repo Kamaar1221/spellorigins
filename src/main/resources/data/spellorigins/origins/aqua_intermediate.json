@@ -1,0 +1,16 @@
+{
+  "condition": {
+    "type": "origins:mod_loaded",
+    "modid": "traveloptics"
+  },
+  "powers": [
+    "spellorigins:aqua/aqua_bonus_intermediate",
+    "spellorigins:aqua/wet",
+    "spellorigins:aqua/lightning_weakness"
+  ],
+  "icon": "traveloptics:aqua_rune",
+  "order": 3,
+  "impact": 2,
+  "name": "Seafaring Witch",
+  "description": "Water is the first thing they see, and the last thing they feel."
+}

@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "spellorigins:blood/blood_bonus_intermediate",
+    "spellorigins:holy_weakness",
+    "spellorigins:blood/devour"
+  ],
+  "icon": "irons_spellbooks:blood_rune",
+  "order": 3,
+  "impact": 2,
+  "name": "Necromancer",
+  "description": "My enemies fear my abominations."
+}

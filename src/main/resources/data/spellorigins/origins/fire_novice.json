@@ -1,0 +1,10 @@
+{
+  "powers": [
+    "spellorigins:fire/fire_bonus_novice"
+  ],
+  "icon": "minecraft:blaze_rod",
+  "order": 2,
+  "impact": 1,
+  "name": "Fire Starter",
+  "description": "The flames within you is small, but fire is still fire."
+}

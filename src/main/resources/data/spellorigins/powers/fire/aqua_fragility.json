@@ -1,0 +1,27 @@
+{
+  "type": "origins:multiple",
+  "name": "Aqua Fragility",
+  "description": "You are very weak to & with aqua spells",
+
+  "aqua_fragility": {
+    "type": "origins:attribute",
+    "modifiers": [
+      {
+        "attribute": "traveloptics:aqua_magic_resist",
+        "value": -0.6,
+        "operation": "multiply_base"
+      },
+      {
+        "attribute": "traveloptics:aqua_spell_power",
+        "value": -0.5,
+        "operation": "multiply_base"
+      }
+    ],
+    "condition": {
+      "type": "origins:mod_loaded",
+      "modid": "traveloptics"
+    }
+  },
+
+  "hide_if_inactive": true
+}

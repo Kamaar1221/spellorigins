@@ -1,0 +1,27 @@
+{
+  "condition": {
+    "type": "origins:mod_loaded",
+    "modid": "traveloptics"
+  },
+  "powers": [
+    "spellorigins:aqua/aqua_bonus_specialist",
+    "spellorigins:aqua/wet",
+    "spellorigins:aqua/lightning_fragility",
+    "spellorigins:lon/lossofknowledge_fire",
+    "spellorigins:lon/lossofknowledge_holy",
+    "spellorigins:lon/lossofknowledge_blood",
+    "spellorigins:lon/lossofknowledge_eldritch",
+    "spellorigins:lon/lossofknowledge_evocation",
+    "spellorigins:lon/lossofknowledge_ender",
+    "spellorigins:lon/lossofknowledge_nature",
+    "spellorigins:lon/lossofknowledge_geo",
+    "spellorigins:lon/lossofknowledge_ice",
+    "spellorigins:lon/lossofknowledge"
+  ],
+
+  "icon": "traveloptics:aqua_upgrade_orb",
+  "order": 11,
+  "impact": 3,
+  "name": "Oceanic Tidecaller",
+  "description": "The oceans bend to your will."
+}

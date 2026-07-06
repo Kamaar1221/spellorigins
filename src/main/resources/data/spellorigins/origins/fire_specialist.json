@@ -1,0 +1,22 @@
+{
+  "powers": [
+    "spellorigins:fire/fire_bonus_specialist",
+    "spellorigins:fire/aqua_fragility",
+    "spellorigins:fire/spellflame",
+    "spellorigins:fire/firespellresist",
+    "spellorigins:lon/lossofknowledge_blood",
+    "spellorigins:lon/lossofknowledge_eldritch",
+    "spellorigins:lon/lossofknowledge_holy",
+    "spellorigins:lon/lossofknowledge_nature",
+    "spellorigins:lon/lossofknowledge_lightning",
+    "spellorigins:lon/lossofknowledge_evocation",
+    "spellorigins:lon/lossofknowledge_geo",
+    "spellorigins:lon/lossofknowledge_ender",
+    "spellorigins:lon/lossofknowledge"
+  ],
+  "icon": "irons_spellbooks:fire_upgrade_orb",
+  "order": 4,
+  "impact": 3,
+  "name": "Sun Worshipper",
+  "description": "The very essence of the sun resides in you, making your fire burn like the surface of it."
+}

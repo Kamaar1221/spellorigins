@@ -1,0 +1,16 @@
+{
+  "condition": {
+    "type": "origins:mod_loaded",
+    "modid": "gtbcs_geomancy_plus"
+  },
+  "powers": [
+    "spellorigins:geo/geo_bonus_intermediate",
+    "spellorigins:geo/tremor",
+    "spellorigins:fire/ice_weakness"
+  ],
+  "icon": "gtbcs_geomancy_plus:geo_rune",
+  "order": 3,
+  "impact": 2,
+  "name": "Earthbender",
+  "description": "The Earth understands you, and you understand it."
+}

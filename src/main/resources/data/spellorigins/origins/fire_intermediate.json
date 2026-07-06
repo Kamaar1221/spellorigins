@@ -1,0 +1,13 @@
+{
+  "powers": [
+    "spellorigins:fire/fire_bonus_intermediate",
+    "spellorigins:fire/aqua_weakness",
+    "spellorigins:fire/ice_weakness",
+    "spellorigins:fire/spellflame"
+  ],
+  "icon": "irons_spellbooks:fire_rune",
+  "order": 3,
+  "impact": 2,
+  "name": "Pyromancer",
+  "description": "Fire flows through your very veins."
+}

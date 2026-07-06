@@ -1,0 +1,15 @@
+{
+  "condition": {
+    "type": "origins:mod_loaded",
+    "modid": "legendary_spellbooks"
+  },
+  "powers": [
+    "spellorigins:annihilation/annihilation_bonus_novice"
+  ],
+  "icon": "legendary_monsters:bottle_of_annihilation",
+  "order": 2,
+  "impact": 1,
+
+  "name": "Destructive Student",
+  "description": "You know so little about true annihilation, yet you can still faintly feel it's power..."
+}

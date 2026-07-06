@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "spellorigins:nature/nature_bonus_intermediate",
+    "spellorigins:nature/fire_weakness",
+    "spellorigins:nature/naturesblight"
+  ],
+  "icon": "irons_spellbooks:nature_rune",
+  "order": 7,
+  "impact": 2,
+  "name": "Great Shaman",
+  "description": "Nature protects you in ways it would not for others."
+}

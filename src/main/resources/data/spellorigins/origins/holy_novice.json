@@ -1,0 +1,10 @@
+{
+  "powers": [
+    "spellorigins:holy/holy_bonus_novice"
+  ],
+  "description": "The heavens hear your words.",
+  "icon": "irons_spellbooks:divine_pearl",
+  "order": 9,
+  "impact": 1,
+  "name": "Monastic"
+}

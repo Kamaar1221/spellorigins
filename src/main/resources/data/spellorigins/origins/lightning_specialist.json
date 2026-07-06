@@ -1,0 +1,22 @@
+{
+  "powers": [
+    "spellorigins:lightning/lightning_bonus_specialist",
+    "spellorigins:lightning/lightningsummon",
+    "spellorigins:lightning/geo_fragility",
+    "spellorigins:lon/lossofknowledge_fire",
+    "spellorigins:lon/lossofknowledge_holy",
+    "spellorigins:lon/lossofknowledge_blood",
+    "spellorigins:lon/lossofknowledge_eldritch",
+    "spellorigins:lon/lossofknowledge_evocation",
+    "spellorigins:lon/lossofknowledge_ender",
+    "spellorigins:lon/lossofknowledge_nature",
+    "spellorigins:lon/lossofknowledge_aqua",
+    "spellorigins:lon/lossofknowledge_ice",
+    "spellorigins:lon/lossofknowledge"
+  ],
+  "icon": "irons_spellbooks:lightning_upgrade_orb",
+  "order": 11,
+  "impact": 3,
+  "name": "Stormcaster",
+  "description": "You can raze entire regions with your crackling lightning, and thunderous storms."
+}

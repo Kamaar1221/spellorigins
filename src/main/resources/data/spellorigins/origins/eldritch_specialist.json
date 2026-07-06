@@ -1,0 +1,24 @@
+{
+  "powers": [
+    "spellorigins:eldritch/eldritch_bonus_specialist",
+    "spellorigins:eldritch/holy_fragility",
+    "spellorigins:eldritch/eldritch_knowledge",
+    "spellorigins:eldritch/runonce",
+    "spellorigins:eldritch/eldritchspellresist",
+    "spellorigins:lon/lossofknowledge_blood",
+    "spellorigins:lon/lossofknowledge_fire",
+    "spellorigins:lon/lossofknowledge_nature",
+    "spellorigins:lon/lossofknowledge_lightning",
+    "spellorigins:lon/lossofknowledge_evocation",
+    "spellorigins:lon/lossofknowledge_geo",
+    "spellorigins:lon/lossofknowledge_ender",
+    "spellorigins:lon/lossofknowledge_ice",
+    "spellorigins:lon/lossofknowledge_aqua",
+    "spellorigins:lon/lossofknowledge"
+  ],
+  "icon": "irons_spellbooks:eldritch_manuscript",
+  "order": 12,
+  "impact": 3,
+  "name": "The Otherworldy",
+  "description": "You are an otherworldly being, devoid of all rhyme and reason."
+}

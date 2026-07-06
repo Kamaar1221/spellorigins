@@ -1,0 +1,15 @@
+{
+  "condition": {
+    "type": "origins:mod_loaded",
+    "modid": "gtbcs_geomancy_plus"
+  },
+  "powers": [
+    "spellorigins:geo/geo_bonus_novice"
+  ],
+  "icon": "mowziesmobs:bluff_rod",
+  "order": 2,
+  "impact": 1,
+
+  "name": "Earthly Spirit",
+  "description": "The ground is your home, and your greatest weapon."
+}

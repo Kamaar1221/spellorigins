@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "spellorigins:ice/ice_bonus_intermediate",
+    "spellorigins:ice/fire_weakness",
+    "spellorigins:ice/spellfreeze"
+  ],
+  "icon": "irons_spellbooks:ice_rune",
+  "order": 5,
+  "impact": 2,
+  "name": "Tundra Sorcerer",
+  "description": "The chilling winds are like fresh air to your lungs."
+}

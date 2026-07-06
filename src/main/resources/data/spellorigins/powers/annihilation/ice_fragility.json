@@ -1,0 +1,21 @@
+{
+  "type": "origins:multiple",
+  "name": "Ice Fragility",
+  "description": "Due to the intense power of the Obliterator originating from Fire, you very are vulnerable to Ice.",
+
+  "ice_fragility": {
+    "type": "apoli:attribute",
+    "modifiers": [
+      {
+        "attribute": "irons_spellbooks:ice_magic_resist",
+        "value": -0.6,
+        "operation": "multiply_base"
+      },
+      {
+        "attribute": "irons_spellbooks:ice_spell_power",
+        "value": -0.5,
+        "operation": "multiply_base"
+      }
+    ]
+  }
+}

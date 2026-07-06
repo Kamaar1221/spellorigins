@@ -1,0 +1,10 @@
+{
+  "powers": [
+    "spellorigins:ice/ice_bonus_novice"
+  ],
+  "icon": "irons_spellbooks:frozen_bone",
+  "order": 4,
+  "impact": 1,
+  "name": "Snow Caster",
+  "description": "Even snow can be deadly, given the caster."
+}

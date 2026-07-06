@@ -1,0 +1,25 @@
+{
+  "type": "origins:multiple",
+  "name": "Aqua Fragility",
+  "description": "Due to the intense power of the Obliterator originating from both Ender and Fire, you are very vulnerable to water.",
+
+  "aqua_fragility": {
+    "type": "origins:attribute",
+    "modifiers": [
+      {
+        "attribute": "traveloptics:aqua_magic_resist",
+        "value": -0.6,
+        "operation": "multiply_base"
+      },
+      {
+        "attribute": "traveloptics:aqua_spell_power",
+        "value": -0.5,
+        "operation": "multiply_base"
+      }
+    ],
+    "condition": {
+      "type": "origins:mod_loaded",
+      "modid": "traveloptics"
+    }
+  }
+}

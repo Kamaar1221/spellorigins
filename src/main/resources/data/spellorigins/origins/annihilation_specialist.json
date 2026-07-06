@@ -1,0 +1,31 @@
+{
+  "condition": {
+    "type": "origins:mod_loaded",
+    "modid": "legendary_spellbooks"
+  },
+  "powers": [
+    "spellorigins:annihilation/annihilation_bonus_specialist",
+    "spellorigins:annihilation/annihilationtrue",
+    "spellorigins:annihilation/annihilationsummon",
+    "spellorigins:lon/lossofknowledge_fire",
+    "spellorigins:lon/lossofknowledge_holy",
+    "spellorigins:lon/lossofknowledge_blood",
+    "spellorigins:lon/lossofknowledge_eldritch",
+    "spellorigins:lon/lossofknowledge_evocation",
+    "spellorigins:lon/lossofknowledge_ender",
+    "spellorigins:lon/lossofknowledge_nature",
+    "spellorigins:lon/lossofknowledge_geo",
+    "spellorigins:lon/lossofknowledge_ice",
+    "spellorigins:lon/lossofknowledge_technomancy",
+    "spellorigins:lon/lossofknowledge_abyssal",
+    "spellorigins:lon/lossofknowledge_wind",
+    "spellorigins:lon/lossofknowledge_aqua",
+    "spellorigins:lon/lossofknowledge"
+  ],
+
+  "icon": "legendary_spellbooks:upgrade_orb_annihilation",
+  "order": 11,
+  "impact": 3,
+  "name": "Obliteration Specialist",
+  "description": "You know the ins and outs of the station and everything that goes on in it, and have gained knowledge others could only wish to obtain."
+}

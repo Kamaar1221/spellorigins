@@ -1,0 +1,24 @@
+{
+  "powers": [
+    "spellorigins:ender/ender_bonus_specialist",
+    "spellorigins:fire/aqua_fragility",
+    "spellorigins:ender/enderbility",
+    "spellorigins:ender/enderresistance",
+    "spellorigins:ender/enderspellresist",
+    "spellorigins:lon/lossofknowledge_blood",
+    "spellorigins:lon/lossofknowledge_eldritch",
+    "spellorigins:lon/lossofknowledge_holy",
+    "spellorigins:lon/lossofknowledge_nature",
+    "spellorigins:lon/lossofknowledge_lightning",
+    "spellorigins:lon/lossofknowledge_evocation",
+    "spellorigins:lon/lossofknowledge_ice",
+    "spellorigins:lon/lossofknowledge_geo",
+    "spellorigins:lon/lossofknowledge_fire",
+    "spellorigins:lon/lossofknowledge"
+  ],
+  "icon": "irons_spellbooks:ender_upgrade_orb",
+  "order": 4,
+  "impact": 3,
+  "name": "One With The End",
+  "description": "The End is your home. Utilize it to it's full potential."
+}

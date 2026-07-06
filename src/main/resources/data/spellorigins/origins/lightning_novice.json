@@ -1,0 +1,10 @@
+{
+  "powers": [
+    "spellorigins:lightning/lightning_bonus_novice"
+  ],
+  "icon": "irons_spellbooks:lightning_bottle",
+  "description": "A couple bolts of lightning can devastate those foolish enough to think otherwise.",
+  "order": 4,
+  "impact": 1,
+  "name": "Lightning Mage"
+}

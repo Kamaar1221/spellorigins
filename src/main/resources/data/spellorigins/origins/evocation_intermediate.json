@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "spellorigins:evocation/evocation_bonus_intermediate",
+    "spellorigins:evocation/evocationsummon",
+    "spellorigins:evocation/blood_weakness"
+  ],
+  "icon": "irons_spellbooks:evocation_rune",
+  "order": 5,
+  "impact": 2,
+  "name": "Pillager Magus",
+  "description": "Despite their ways, you've learned the magic of a Pillager, and become one amongst their magical ranks."
+}

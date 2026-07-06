@@ -1,0 +1,22 @@
+{
+  "powers": [
+    "spellorigins:evocation/evocation_bonus_specialist",
+    "spellorigins:evocation/evocationsummon",
+    "spellorigins:evocation/fellowevokers",
+    "spellorigins:evocation/blood_fragility",
+    "spellorigins:lon/lossofknowledge_eldritch",
+    "spellorigins:lon/lossofknowledge_holy",
+    "spellorigins:lon/lossofknowledge_nature",
+    "spellorigins:lon/lossofknowledge_lightning",
+    "spellorigins:lon/lossofknowledge_aqua",
+    "spellorigins:lon/lossofknowledge_ice",
+    "spellorigins:lon/lossofknowledge_ender",
+    "spellorigins:lon/lossofknowledge_geo",
+    "spellorigins:lon/lossofknowledge"
+  ],
+  "icon": "irons_spellbooks:evocation_upgrade_orb",
+  "order": 4,
+  "impact": 3,
+  "name": "Supreme Illager",
+  "description": "You've gotten as high as you can go, and now, Pillager magic is second nature to you. Embrace your place amongst them."
+}

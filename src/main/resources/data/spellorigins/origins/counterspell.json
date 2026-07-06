@@ -1,0 +1,11 @@
+{
+  "powers": [
+    "spellorigins:spellprotect",
+    "spellorigins:nospells"
+  ],
+  "icon": "irons_spellbooks:spellbreaker",
+  "order": 13,
+  "impact": 3,
+  "name": "Magehunter",
+  "description": "Remember what those mages took from you, and show them your rage."
+}

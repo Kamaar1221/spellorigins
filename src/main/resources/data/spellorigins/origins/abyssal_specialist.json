@@ -1,0 +1,31 @@
+{
+  "condition": {
+    "type": "origins:mod_loaded",
+    "modid": "cataclysm_spellbooks"
+  },
+  "powers": [
+    "spellorigins:abyssal/abyssal_bonus_specialist",
+    "spellorigins:abyssal/tidalshift",
+    "spellorigins:abyssal/firststrike",
+    "spellorigins:lon/lossofknowledge_fire",
+    "spellorigins:lon/lossofknowledge_holy",
+    "spellorigins:lon/lossofknowledge_blood",
+    "spellorigins:lon/lossofknowledge_eldritch",
+    "spellorigins:lon/lossofknowledge_evocation",
+    "spellorigins:lon/lossofknowledge_ender",
+    "spellorigins:lon/lossofknowledge_nature",
+    "spellorigins:lon/lossofknowledge_geo",
+    "spellorigins:lon/lossofknowledge_ice",
+    "spellorigins:lon/lossofknowledge_technomancy",
+    "spellorigins:lon/lossofknowledge_annihilation",
+    "spellorigins:lon/lossofknowledge_wind",
+    "spellorigins:lon/lossofknowledge_aqua",
+    "spellorigins:lon/lossofknowledge"
+  ],
+
+  "icon": "cataclysm_spellbooks:abyssal_upgrade_orb",
+  "order": 12,
+  "impact": 3,
+  "name": "Deepsea Terror",
+  "description": "People tell tales about you ravaging entire fleets in single nights, and yet, they don't know a fraction of your power..."
+}

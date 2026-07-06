@@ -1,0 +1,20 @@
+{
+  "type": "origins:multiple",
+  "name": "Annihilation Power",
+  "description": "Gain +15% annihilation spell power.",
+
+  "annihilation_bonus_novice": {
+    "type": "apoli:attribute",
+    "condition": {
+      "type": "origins:mod_loaded",
+      "modid": "legendary_spellbooks"
+    },
+    "modifiers": [
+      {
+        "attribute": "legendary_spellbooks:annihilation_spell_power",
+        "value": 0.15,
+        "operation": "multiply_base"
+      }
+    ]
+  }
+}

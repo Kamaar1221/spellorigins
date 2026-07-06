@@ -1,0 +1,11 @@
+{
+  "powers": [
+    "spellorigins:holy/holy_bonus_intermediate",
+    "spellorigins:holy/smite"
+  ],
+  "icon": "irons_spellbooks:holy_rune",
+  "order": 10,
+  "impact": 2,
+  "name": "Holy Cleric",
+  "description": "You've devoted yourself to the heavens, and the heavens answer your prayers."
+}

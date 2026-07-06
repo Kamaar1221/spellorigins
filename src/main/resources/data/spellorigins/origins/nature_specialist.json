@@ -1,0 +1,23 @@
+{
+  "powers": [
+    "spellorigins:nature/nature_bonus_specialist",
+    "spellorigins:naturefire_fragility",
+    "spellorigins:nature/naturesblight",
+    "spellorigins:nature/motherofearth",
+    "spellorigins:lon/lossofknowledge_blood",
+    "spellorigins:lon/lossofknowledge_eldritch",
+    "spellorigins:lon/lossofknowledge_holy",
+    "spellorigins:lon/lossofknowledge_lightning",
+    "spellorigins:lon/lossofknowledge_evocation",
+    "spellorigins:lon/lossofknowledge_ender",
+    "spellorigins:lon/lossofknowledge_ice",
+    "spellorigins:lon/lossofknowledge_aqua",
+    "spellorigins:lon/lossofknowledge_geo",
+    "spellorigins:lon/lossofknowledge"
+  ],
+  "icon": "irons_spellbooks:nature_upgrade_orb",
+  "order": 8,
+  "impact": 3,
+  "name": "Child Of Nature",
+  "description": "Mother Nature tries to protect all, but as Her child, She puts you as Her utmost priority."
+}

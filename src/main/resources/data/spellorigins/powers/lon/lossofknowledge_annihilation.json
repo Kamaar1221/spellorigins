@@ -1,0 +1,19 @@
+{
+  "type": "origins:multiple",
+  "name": "Aqua lon",
+  "hidden": "true",
+  "aqua": {
+    "type": "apoli:attribute",
+    "condition": {
+      "type": "origins:mod_loaded",
+      "modid": "legendary_spellbooks"
+    },
+    "modifiers": [
+      {
+        "attribute": "legendary_spellbooks:annihilation_spell_power",
+        "value": -0.2,
+        "operation": "multiply_base"
+      }
+    ]
+  }
+}

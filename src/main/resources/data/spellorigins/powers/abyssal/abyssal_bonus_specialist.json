@@ -1,0 +1,20 @@
+{
+  "type": "origins:multiple",
+  "name": "Abyssal Power",
+  "description": "Gain +30% Abyssal Spell Power.",
+
+  "geo": {
+    "type": "apoli:attribute",
+    "condition": {
+      "type": "origins:mod_loaded",
+      "modid": "cataclysm_spellbooks"
+    },
+    "modifiers": [
+      {
+        "attribute": "cataclysm_spellbooks:abyssal_spell_power",
+        "value": 0.30,
+        "operation": "multiply_base"
+      }
+    ]
+  }
+}

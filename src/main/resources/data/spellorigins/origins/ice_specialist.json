@@ -1,0 +1,23 @@
+{
+  "powers": [
+    "spellorigins:ice/ice_bonus_specialist",
+    "spellorigins:ice/fire_fragility",
+    "spellorigins:ice/spellfreeze",
+    "spellorigins:ice/icespellresist",
+    "spellorigins:lon/lossofknowledge_blood",
+    "spellorigins:lon/lossofknowledge_eldritch",
+    "spellorigins:lon/lossofknowledge_holy",
+    "spellorigins:lon/lossofknowledge_nature",
+    "spellorigins:lon/lossofknowledge_lightning",
+    "spellorigins:lon/lossofknowledge_evocation",
+    "spellorigins:lon/lossofknowledge_ender",
+    "spellorigins:lon/lossofknowledge_aqua",
+    "spellorigins:lon/lossofknowledge_geo",
+    "spellorigins:lossofknowledge"
+  ],
+  "icon": "irons_spellbooks:ice_upgrade_orb",
+  "order": 6,
+  "impact": 3,
+  "name": "Frigid Archmage",
+  "description": "You are the very incarnation of frost, and can turn the world into an Ice Age in an instant."
+}

@@ -1,0 +1,9 @@
+{
+  "powers": [
+    "spellorigins:arcane_bonus",
+    "spellorigins:mana_bonus"
+  ],
+  "icon": "irons_spellbooks:mana_upgrade_orb",
+  "order": 1,
+  "impact": 1
+}

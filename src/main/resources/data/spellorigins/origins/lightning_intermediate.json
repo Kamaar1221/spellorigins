@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "spellorigins:lightning/lightning_bonus_intermediate",
+    "spellorigins:lightning/geo_weakness",
+    "spellorigins:lightning/lightningsummon"
+  ],
+  "icon": "irons_spellbooks:lightning_rune",
+  "description": "Entire storms now bend to you.",
+  "order": 5,
+  "impact": 2,
+  "name": "Electomancer"
+}

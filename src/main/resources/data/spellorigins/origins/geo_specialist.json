@@ -1,0 +1,28 @@
+{
+  "condition": {
+    "type": "origins:mod_loaded",
+    "modid": "gtbcs_geomancy_plus"
+  },
+  "powers": [
+    "spellorigins:geo/geo_bonus_specialist",
+    "spellorigins:geo/tremor",
+    "spellorigins:geo/geospellresist",
+    "spellorigins:fire/ice_fragility",
+    "spellorigins:lon/lossofknowledge_fire",
+    "spellorigins:lon/lossofknowledge_holy",
+    "spellorigins:lon/lossofknowledge_blood",
+    "spellorigins:lon/lossofknowledge_eldritch",
+    "spellorigins:lon/lossofknowledge_evocation",
+    "spellorigins:lon/lossofknowledge_ender",
+    "spellorigins:lon/lossofknowledge_nature",
+    "spellorigins:lon/lossofknowledge_lightning",
+    "spellorigins:lon/lossofknowledge_aqua",
+    "spellorigins:lon/lossofknowledge"
+  ],
+
+  "icon": "gtbcs_geomancy_plus:geo_upgrade_orb",
+  "order": 11,
+  "impact": 3,
+  "name": "Terramancer",
+  "description": "Now, you are able to bend entire mountains to your will."
+}
